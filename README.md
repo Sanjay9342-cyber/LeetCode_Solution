@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0013-roman-to-integer) |
@@ -197,5 +198,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0002-add-two-numbers) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0116-populating-next-right-pointers-in-each-node) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
