@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0412-fizz-buzz) |
+| [1185-day-of-the-week](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1185-day-of-the-week) |
 ## Newton's Method
 |  |
 | ------- |
