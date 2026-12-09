@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0643-maximum-average-subarray-i) |
 | [0733-flood-fill](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0733-flood-fill) |
 | [1480-running-sum-of-1d-array](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1480-running-sum-of-1d-array) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Binary Search
 |  |
 | ------- |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0414-third-maximum-number) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Counting
 |  |
 | ------- |
