@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0414-third-maximum-number) |
 | [0463-island-perimeter](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0463-island-perimeter) |
 | [0575-distribute-candies](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0575-distribute-candies) |
+| [0636-exclusive-time-of-functions](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0636-exclusive-time-of-functions) |
 | [0643-maximum-average-subarray-i](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0643-maximum-average-subarray-i) |
 | [0733-flood-fill](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0733-flood-fill) |
 | [1480-running-sum-of-1d-array](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1480-running-sum-of-1d-array) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0225-implement-stack-using-queues) |
+| [0636-exclusive-time-of-functions](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0636-exclusive-time-of-functions) |
 ## Two Pointers
 |  |
 | ------- |
