@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0412-fizz-buzz) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Hash Table
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0169-majority-element) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -209,4 +211,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0002-add-two-numbers) |
+## Greedy
+|  |
+| ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1221-split-a-string-in-balanced-strings) |
 <!---LeetCode Topics End-->
