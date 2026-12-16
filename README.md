@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0412-fizz-buzz) |
+| [0451-sort-characters-by-frequency](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0451-sort-characters-by-frequency) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Hash Table
 |  |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0389-find-the-difference) |
+| [0451-sort-characters-by-frequency](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0451-sort-characters-by-frequency) |
 | [0575-distribute-candies](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0575-distribute-candies) |
 ## Sorting
 |  |
@@ -135,11 +137,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0414-third-maximum-number) |
+| [0451-sort-characters-by-frequency](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0451-sort-characters-by-frequency) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0169-majority-element) |
+| [0451-sort-characters-by-frequency](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0451-sort-characters-by-frequency) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -215,4 +219,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/1221-split-a-string-in-balanced-strings) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Sanjay9342-cyber/LeetCode_Solution/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
